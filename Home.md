@@ -1,6 +1,14 @@
 Welcome to the escape_room_level_1 wiki!
 
+## 📖 Descripción
 
+Bienvenido a la Wiki de **Escape Room LVL1 — NEXUS-9**.
+
+Este proyecto corresponde al desarrollo de un videojuego tipo **Escape Room**, desarrollado por el grupo **Escape Room LVL1**, perteneciente al programa de formación **ADSO3231252**.
+
+El objetivo del jugador es explorar el laboratorio **NEXUS-9**, resolver diferentes desafíos, encontrar objetos y pistas, interactuar con elementos del escenario y finalmente escapar antes de que se agote el tiempo disponible.
+
+---
 
 ![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-brightgreen)  ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter) ![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart) ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js) ![Express](https://img.shields.io/badge/Express.js-REST-000000?logo=express) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql) ![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github) ![Jira](https://img.shields.io/badge/Jira-Project-0052CC?logo=jira) ![Figma](https://img.shields.io/badge/Figma-UX%2FUI-F24E1E?logo=figma)
 
